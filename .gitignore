@@ -1,0 +1,10 @@
+node_modules
+.env
+.env.*
+dist
+build
+.next
+coverage
+uploads/*
+!uploads/.gitkeep
+src/noble-network-455801-h8-bb20b0d204e8.json
